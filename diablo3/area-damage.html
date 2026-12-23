@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-55QEP9W9BQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-55QEP9W9BQ');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ディアブロ3 範囲ダメージの仕組みを図解｜PS4版攻略</title>
+<meta name="description" content="ディアブロ3の範囲ダメージ（範囲ダメ）の仕組みを初心者向けに図解。20%の確率で周囲10ヤードの敵に飛ぶ追加ダメージと、敵が密集するほど強くなる理由。">
+<style>
+:root{--bg:#111111;--panel:#1b1b1b;--line:#696666;--text:#e0e0e0;--muted:#b8b8b8;--accent:#d4c39e;--accent2:#bf0a0a;--legendary:#ff8000}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.7}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{color:var(--accent2);text-shadow:0 2px 8px rgba(0,0,0,.7);font-size:clamp(22px,4.5vw,34px)}
+h2{border-bottom:2px solid var(--line);padding-bottom:6px;margin-top:40px;color:var(--accent)}
+a{color:var(--accent)}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+.figure{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;text-align:center}
+.figure svg{max-width:100%;height:auto}
+.caption{color:var(--muted);font-size:14px}
+table{width:100%;border-collapse:collapse;margin:12px 0 24px;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#B32424;color:#e0e0e0}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<p><a href="index.html">← トップへ戻る</a></p>
+<h1>範囲ダメージの仕組み（図解）</h1>
+<p>装備のオプションでよく見る「範囲ダメージ」。名前だけだと分かりにくいですが、仕組みはシンプルです。</p>
+
+<div class="note">
+<p><strong>一言でいうと：</strong>敵を攻撃したとき、<strong>20%の確率</strong>で、攻撃した敵の<strong>周囲10ヤード以内にいる他の敵</strong>にも追加ダメージが飛びます。その追加ダメージの大きさが、装備やパラゴンで積んだ「範囲ダメージ○○%」です。</p>
+</div>
+
+<h2>図で見るとこうなります</h2>
+<div class="figure">
+<svg viewBox="0 0 640 420" role="img" aria-label="範囲ダメージの図解。攻撃した敵を中心に10ヤードの円があり、円の中の敵に追加ダメージが飛び、円の外の敵には飛ばない">
+<circle cx="300" cy="210" r="150" fill="rgba(191,10,10,0.12)" stroke="#bf0a0a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="300" y="45" fill="#e0e0e0" font-size="17" text-anchor="middle">半径10ヤード</text>
+<circle cx="300" cy="210" r="34" fill="#bf0a0a"/>
+<text x="300" y="204" fill="#ffffff" font-size="15" text-anchor="middle">攻撃した</text>
+<text x="300" y="226" fill="#ffffff" font-size="15" text-anchor="middle">敵</text>
+<circle cx="205" cy="140" r="26" fill="#696666"/>
+<circle cx="395" cy="135" r="26" fill="#696666"/>
+<circle cx="200" cy="285" r="26" fill="#696666"/>
+<circle cx="400" cy="290" r="26" fill="#696666"/>
+<text x="205" y="146" fill="#ffffff" font-size="14" text-anchor="middle">敵</text>
+<text x="395" y="141" fill="#ffffff" font-size="14" text-anchor="middle">敵</text>
+<text x="200" y="291" fill="#ffffff" font-size="14" text-anchor="middle">敵</text>
+<text x="400" y="296" fill="#ffffff" font-size="14" text-anchor="middle">敵</text>
+<line x1="278" y1="188" x2="228" y2="158" stroke="#ff8000" stroke-width="3"/>
+<line x1="324" y1="188" x2="372" y2="156" stroke="#ff8000" stroke-width="3"/>
+<line x1="278" y1="234" x2="224" y2="266" stroke="#ff8000" stroke-width="3"/>
+<line x1="324" y1="234" x2="376" y2="270" stroke="#ff8000" stroke-width="3"/>
+<text x="300" y="395" fill="#ff8000" font-size="17" text-anchor="middle">20%の確率で、円の中の敵に追加ダメージ</text>
+<circle cx="565" cy="210" r="26" fill="#333333" stroke="#696666"/>
+<text x="565" y="216" fill="#b8b8b8" font-size="14" text-anchor="middle">敵</text>
+<text x="565" y="260" fill="#b8b8b8" font-size="14" text-anchor="middle">円の外は</text>
+<text x="565" y="280" fill="#b8b8b8" font-size="14" text-anchor="middle">当たらない</text>
+</svg>
+<p class="caption">中心は「自分」ではなく「攻撃した敵」です。遠距離攻撃でも、敵の周りにいる敵へ飛びます。</p>
+</div>
+
+<h2>数字の例</h2>
+<p>範囲ダメージが合計100%あるとします。</p>
+<table>
+<tr><th>場面</th><th>どうなるか</th></tr>
+<tr><td>敵1体に100のダメージを与えた</td><td>20%の確率で、周囲10ヤードの他の敵にも100の追加ダメージ</td></tr>
+<tr><td>範囲ダメージが合計200%ある</td><td>追加ダメージは200になる（確率は20%のまま）</td></tr>
+<tr><td>敵が1体だけ（ボス戦など）</td><td>飛ぶ先がいないので、範囲ダメージはほぼ無意味</td></tr>
+</table>
+<p>大事なのは、<strong>確率はいつも20%で固定</strong>だということ。装備で増やせるのは「当たったときの大きさ」の方です。</p>
+
+<h2>敵が密集するほど強い理由</h2>
+<p>範囲攻撃で敵10体をまとめて攻撃すると、10体それぞれについて20%の判定が起きます。当たった敵の周りにいる敵は、何体分もの追加ダメージを重ねて受けます。</p>
+<p>だから範囲ダメージは、敵を集めて一気に殴るビルドほど効きます。逆に、敵がバラバラに散らばっていると効果は薄くなります。「敵を集める」スキルと相性がいいのはこのためです。</p>
+
+<h2>どこで稼げるか</h2>
+<ul>
+<li>パラゴンポイント（攻撃カテゴリ）で最大50%</li>
+<li>装備のオプション：武器・指輪・首飾り・手袋・肩・オフハンドなどに、1部位あたり最大20%前後</li>
+</ul>
+<p>合計100%を超えることも普通にあります。ただし、クリティカル率やクールダウン短縮など、他の大事なオプションと枠を取り合うので、積みすぎにも注意です。</p>
+
+<h2>知っておくと迷わない注意点</h2>
+<ul>
+<li>追加ダメージは、攻撃した敵本人には当たらず、周りの敵にだけ飛びます</li>
+<li>ペットや召喚物の攻撃、荊棘（とげ）のダメージからは発生しません</li>
+<li>範囲ダメージ自体が連鎖して、さらに範囲ダメージを生むことはありません</li>
+<li>元の攻撃がクリティカルなら、その大きなダメージを基準に計算されます（追加ダメージ自体はクリティカル表示にはなりません）</li>
+</ul>
+
+<div class="note">
+<p><strong>まとめ：</strong>範囲ダメージは「敵が密集しているときに、周りへ飛ぶおまけのダメージ」。ボス1体には効かず、集団戦で真価を発揮します。ビルド紹介で範囲ダメージが推奨されていたら、「このビルドは敵を集めて殴るタイプなんだな」と読めばOKです。</p>
+</div>
+
+<p><a href="index.html">← トップへ戻る</a></p>
+</main>
+<footer>PS4版ディアブロ3攻略<p style="font-size:12px">Diablo III © Blizzard Entertainment, Inc. 本サイトは非公式のファンサイトです。掲載画像はプレイ中に撮影したスクリーンショットです。</p></footer>
+</body>
+</html>
