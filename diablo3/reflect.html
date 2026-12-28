@@ -26,12 +26,13 @@ table{width:100%;border-collapse:collapse;margin:12px 0 24px;font-size:15px}
 th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 th{background:#B32424;color:#e0e0e0}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:24px;border-top:1px solid var(--line)}
-</style>
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.toc a{border:1px solid #d4c39e;border-radius:999px;padding:6px 12px;text-decoration:none}</style>
 </head>
 <body>
 <main>
 <p><a href="index.html">← トップへ戻る</a></p>
 <h1>投射物を反射する敵 関連スキル</h1>
+<nav class="toc"><a href="#toc-1">反射する敵</a><a href="#toc-2">反射されるスキル・されないスキル</a><a href="#toc-3">対策</a></nav>
 <p>自分の高火力がそのまま返ってくる、ハードコアでは特に怖い仕様です。反射する敵は主に2系統です。</p>
 
 <div class="figure">
@@ -41,13 +42,13 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px;border-t
 <p class="caption">サンド・デュエラー（砂のバリア中）</p>
 </div>
 
-<h2>反射する敵</h2>
+<h2 id="toc-1">反射する敵</h2>
 <ul>
 <li><strong>デューン・ダーヴィッシュ系：</strong>体を高速回転させている間だけ反射します。回転していない時は普通にダメージが通ります。跳ね返った弾は味方にも当たります</li>
 <li><strong>サンド・デュエラー系：</strong>体の周りに砂のバリアを纏っている間だけ反射します。バリアがない時は反射しません</li>
 </ul>
 
-<h2>反射されるスキル・されないスキル</h2>
+<h2 id="toc-2">反射されるスキル・されないスキル</h2>
 <p>基本は「発射されてから敵に届くまでに弾速があるスキル」が投射物とみなされます。</p>
 <table>
 <tr><th>反射される（自傷あり）</th><td>クルセイダー〈ジャスティス〉〈祝福のハンマー〉、デーモン・ハンター〈インペイル〉〈ハンガリング・アロー〉、ウィザード〈フローズン・オーブ〉〈マジック・ミサイル〉、ネクロマンサー〈ボーン・スピア〉など。自分の火力がそのまま乗って返ってくるので、主力スキルが反射されると即死の原因になります</td></tr>
@@ -55,7 +56,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px;border-t
 <tr><th>反射されない</th><td>ビーム・チャネリング系（〈ディスインテグレイト〉など）、即時範囲発生系（〈エクスプローシブ・ブラスト〉〈コープス・エクスプロージョン〉など）、近接・ペットの直接攻撃。回転中・バリア中でもダメージを与えられます</td></tr>
 </table>
 
-<h2>対策</h2>
+<h2 id="toc-3">対策</h2>
 <ul>
 <li><strong>モーションを見て攻撃を止める：</strong>回転中・バリア中は、反射リスクのあるスキルを使わない</li>
 <li><strong>エリート特性「遠距離攻撃弱体化」との併用に注意：</strong>青いドームの近くに反射持ちがいると、跳ね返された弾がドーム内に滞留して、近づいた瞬間に多段ヒットすることがあります</li>

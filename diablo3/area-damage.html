@@ -29,19 +29,20 @@ table{width:100%;border-collapse:collapse;margin:12px 0 24px;font-size:15px}
 th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 th{background:#B32424;color:#e0e0e0}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:24px;border-top:1px solid var(--line)}
-</style>
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.toc a{border:1px solid #d4c39e;border-radius:999px;padding:6px 12px;text-decoration:none}</style>
 </head>
 <body>
 <main>
 <p><a href="index.html">← トップへ戻る</a></p>
 <h1>範囲ダメージの仕組み（図解）</h1>
+<nav class="toc"><a href="#toc-1">図で見るとこうなります</a><a href="#toc-2">数字の例</a><a href="#toc-3">敵が密集するほど強い理由</a><a href="#toc-4">どこで稼げるか</a><a href="#toc-5">知っておくと迷わない注意点</a></nav>
 <p>装備のオプションでよく見る「範囲ダメージ」。名前だけだと分かりにくいですが、仕組みはシンプルです。</p>
 
 <div class="note">
 <p><strong>一言でいうと：</strong>敵を攻撃したとき、<strong>20%の確率</strong>で、攻撃した敵の<strong>周囲10ヤード以内にいる他の敵</strong>にも追加ダメージが飛びます。その追加ダメージの大きさが、装備やパラゴンで積んだ「範囲ダメージ○○%」です。</p>
 </div>
 
-<h2>図で見るとこうなります</h2>
+<h2 id="toc-1">図で見るとこうなります</h2>
 <div class="figure">
 <svg viewBox="0 0 640 420" role="img" aria-label="範囲ダメージの図解。攻撃した敵を中心に10ヤードの円があり、円の中の敵に追加ダメージが飛び、円の外の敵には飛ばない">
 <circle cx="300" cy="210" r="150" fill="rgba(191,10,10,0.12)" stroke="#bf0a0a" stroke-width="2" stroke-dasharray="8 6"/>
@@ -70,7 +71,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px;border-t
 <p class="caption">中心は「自分」ではなく「攻撃した敵」です。遠距離攻撃でも、敵の周りにいる敵へ飛びます。</p>
 </div>
 
-<h2>数字の例</h2>
+<h2 id="toc-2">数字の例</h2>
 <p>範囲ダメージが合計100%あるとします。</p>
 <table>
 <tr><th>場面</th><th>どうなるか</th></tr>
@@ -80,18 +81,18 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px;border-t
 </table>
 <p>大事なのは、<strong>確率はいつも20%で固定</strong>だということ。装備で増やせるのは「当たったときの大きさ」の方です。</p>
 
-<h2>敵が密集するほど強い理由</h2>
+<h2 id="toc-3">敵が密集するほど強い理由</h2>
 <p>範囲攻撃で敵10体をまとめて攻撃すると、10体それぞれについて20%の判定が起きます。当たった敵の周りにいる敵は、何体分もの追加ダメージを重ねて受けます。</p>
 <p>だから範囲ダメージは、敵を集めて一気に殴るビルドほど効きます。逆に、敵がバラバラに散らばっていると効果は薄くなります。「敵を集める」スキルと相性がいいのはこのためです。</p>
 
-<h2>どこで稼げるか</h2>
+<h2 id="toc-4">どこで稼げるか</h2>
 <ul>
 <li>パラゴンポイント（攻撃カテゴリ）で最大50%</li>
 <li>装備のオプション：武器・指輪・首飾り・手袋・肩・オフハンドなどに、1部位あたり最大20%前後</li>
 </ul>
 <p>合計100%を超えることも普通にあります。ただし、クリティカル率やクールダウン短縮など、他の大事なオプションと枠を取り合うので、積みすぎにも注意です。</p>
 
-<h2>知っておくと迷わない注意点</h2>
+<h2 id="toc-5">知っておくと迷わない注意点</h2>
 <ul>
 <li>追加ダメージは、攻撃した敵本人には当たらず、周りの敵にだけ飛びます</li>
 <li>ペットや召喚物の攻撃でも発生します（ガルガンチュアンなど。パッチ2.3.0でそうなりました）。ただし、装備効果で確率召喚されるタイプの追加召喚物や、荊棘（とげ）のダメージからは発生しません</li>
